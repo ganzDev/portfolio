@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Name | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<header class="header">
+    <nav class="nav">
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#connect">Connect</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">Hello, I’m</p>
+            <h1>Daniel Ganzha</h1>
+
+            <h2>Software & Cybersecurity Engineer</h2>
+
+            <p>
+                I build secure, scalable, and efficient software systems while focusing on
+                cybersecurity, automation, and modern engineering solutions.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary">View Projects</a>
+                <a href="#connect" class="btn secondary">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>
+                I’m a passionate Software & Cybersecurity Engineer focused on building
+                reliable applications, secure systems, and efficient digital solutions.
+                My interests include software development, cybersecurity, automation,
+                cloud technologies, and solving complex technical challenges through
+                clean engineering practices.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills" class="section alt">
+        <div class="container">
+            <h2>Technical Skills</h2>
+
+            <div class="skills-table">
+
+                <div class="skill-row">
+                    <div class="skill-title">Programming</div>
+                    <div class="skill-items badges">
+                        <span>Python</span>
+                        <span>C++</span>
+                        <span>Java</span>
+                        <span>JavaScript</span>
+                        <span>C#</span>
+                        <span>SQL</span>
+                        <span>MySQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-row">
+                    <div class="skill-title">Cybersecurity</div>
+                    <div class="skill-items badges">
+                        <span>Packet Analysis</span>
+                        <span>ARP Spoofing</span>
+                        <span>DNS Attacks</span>
+                        <span>XSS Testing</span>
+                        <span>Threat Detection</span>
+                        <span>Vulnerability Assessment</span>
+                        <span>MITRE ATT&CK</span>
+                    </div>
+                </div>
+
+                <div class="skill-row">
+                    <div class="skill-title">Tools & Platforms</div>
+                    <div class="skill-items badges">
+                        <span>Wireshark</span>
+                        <span>Snort</span>
+                        <span>pfSense</span>
+                        <span>Nmap</span>
+                        <span>Metasploit</span>
+                        <span>Linux</span>
+                        <span>Windows</span>
+                    </div>
+                </div>
+
+                <div class="skill-row">
+                    <div class="skill-title">Development</div>
+                    <div class="skill-items badges">
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>REST APIs</span>
+                        <span>OOP</span>
+                        <span>Debugging</span>
+                        <span>Data Structures</span>
+                        <span>Version Control</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2>Projects</h2>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>Portfolio Website</h3>
+                    <p>
+                        A responsive landing page built with HTML, CSS, and JavaScript.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://github.com/ganzDev/portfolio" target="_blank">
+                            <i class="fa-brands fa-github"></i>
+                            GitHub
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <h3>LLM Log Analysis + MITRE ATT&CK Integration</h3>
+                    <p>
+                        LogGPT with the implementation of MITRE ATT&CK knowledge base to detect and identify
+                        cyber attacks based on security logs.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://github.com/ganzDev/LogGPT-MITRE" target="_blank">
+                            <i class="fa-brands fa-github"></i>
+                            GitHub
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <h3>Anti-Script Injection Browser Extension</h3>
+                    <p>
+                        A browser extension designed to prevent cross-site scripting (XSS) attacks by analyzing and
+                        filtering malicious scripts.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://github.com/OrgitoV/Anti-Script-Injection-Browser-Extension" target="_blank">
+                            <i class="fa-brands fa-github"></i>
+                            GitHub
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="connect" class="section alt">
+        <div class="container">
+            <h2>Connect</h2>
+
+            <p>
+                Interested in working together or discussing software engineering,
+                cybersecurity, or new opportunities? Reach out below.
+            </p>
+
+            <div class="connect-links">
+                <a href="mailto:ganzha.dev@gmail.com">
+                    <i class="fa-solid fa-envelope"></i>
+                    Email
+                </a>
+
+                <a href="https://github.com/ganzDev/" target="_blank">
+                    <i class="fa-brands fa-github"></i>
+                    GitHub
+                </a>
+
+                <a href="https://www.linkedin.com/in/ganzhadev/" target="_blank">
+                    <i class="fa-brands fa-linkedin"></i>
+                    LinkedIn
+                </a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© <span id="year"></span> Daniel Ganzha. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+
+</html>
